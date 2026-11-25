@@ -66,7 +66,7 @@
 
 AgentReady, powered by Ingenious AI, offers automated scans of WooCommerce, WordPress and custom e‑commerce stores to assess their readiness for AI shopping agents. The service evaluates catalog access, feed hygiene and price accuracy, providing a free initial scan and detailed reports. Paid plans add deeper analysis and ongoing monitoring, helping merchants ensure their stores meet emerging AI agent standards.
 
-**Areas:** Company · AI · E-commerce · Store · Catalog
+**Areas:** Company · Artificial Intelligence · E-Commerce · Store · Catalog
 
 ## AgentReady (Ingenious AI) on APIs.io
 
@@ -121,25 +121,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.2** — thin · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 28.8** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
+| Discoverability | 82.1 |
 | Contract quality | 0.0 |
-| Contract governance | 65.5 |
-| Operational transparency | 10.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 53.2 |
+| Access clarity | 44.7 |
 
-**Agent readiness 12.8** — agent-aware
+**Agent readiness 4.9** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -158,6 +158,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
 
