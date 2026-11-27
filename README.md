@@ -1,4 +1,4 @@
-# AgentReady (Ingenious AI)
+# AgentReady
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentReady, powered by Ingenious AI, offers automated scans of WooCommerce, WordPress and custom e‑commerce stores to assess their readiness for AI shopping agents. The service evaluates catalog access, feed hygiene and price accuracy, providing a free initial scan and detailed reports. Paid plans add deeper analysis and ongoing monitoring, helping merchants ensure their stores meet emerging AI agent standards.
+AgentReady provides automated readiness scans for e‑commerce platforms such as WooCommerce and WordPress, evaluating catalog access, data hygiene, and price accuracy to determine suitability for AI shopping agents. The free scan generates a detailed report, while paid plans add continuous monitoring, alerts for misrepresentations, and deeper analysis to help merchants keep their stores compliant with emerging AI agent requirements.
 
-**Areas:** Company · Artificial Intelligence · E-Commerce · Store · Catalog
+**Areas:** Company · AI · E-commerce · Store · Catalog
 
-## AgentReady (Ingenious AI) on APIs.io
+## AgentReady on APIs.io
 
-Everything profiled for AgentReady (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentready-getingeniousai-com/](https://apis.io/providers/agentready-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for AgentReady is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentready-getingeniousai-com/](https://apis.io/providers/agentready-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (4)
 
@@ -87,26 +87,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [AgentReady (Ingenious AI) Agentic Access](https://apis.io/agentic-access/agentready-getingeniousai-com/agentready-getingeniousai-com-agentic-access/)
+- [AgentReady Agentic Access](https://apis.io/agentic-access/agentready-getingeniousai-com/agentready-getingeniousai-com-agentic-access/)
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [AgentReady (Ingenious AI) API Rules](https://apis.io/rules/agentready-getingeniousai-com/agentready-getingeniousai-com-rules/)
+- [AgentReady API Rules](https://apis.io/rules/agentready-getingeniousai-com/agentready-getingeniousai-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [AgentReady (Ingenious AI) Authentication](https://apis.io/security/agentready-getingeniousai-com/agentready-getingeniousai-com-authentication/)
-- [AgentReady (Ingenious AI) Domain Security](https://apis.io/security/agentready-getingeniousai-com/agentready-getingeniousai-com-domain-security/)
+- [AgentReady Authentication](https://apis.io/security/agentready-getingeniousai-com/agentready-getingeniousai-com-authentication/)
+- [AgentReady Domain Security](https://apis.io/security/agentready-getingeniousai-com/agentready-getingeniousai-com-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [AgentReady (Ingenious AI) Plans Pricing](https://apis.io/plans/agentready-getingeniousai-com/agentready-getingeniousai-com-plans-pricing/)
+- [AgentReady Plans Pricing](https://apis.io/plans/agentready-getingeniousai-com/agentready-getingeniousai-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -121,11 +121,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.8** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 29.5** — thin · rubric 0.30.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 82.1 |
+| Discoverability | 89.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
 | Operational transparency | 9.5 |
@@ -161,6 +161,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
 
@@ -170,7 +171,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentReady (Ingenious AI): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentReady: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
